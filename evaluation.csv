@@ -1,0 +1,13 @@
+Test,Expected behavior,Actual behavior
+T01,Eight records have IDs and metadata; search returns ordered IDs and scores,
+T02,Upsert and deletion are verified by a query; zero vectors are handled,
+T03,Six query outcomes are documented including paraphrase and unrelated query,
+T04,Exact keyword query returns the relevant workshop,
+T05,Synonym query retrieves a semantically related workshop,
+T06,Misspelling query is tested,
+T07,Out-of-domain query is rejected by the relevance threshold,
+T08,Rare course code retrieves the corresponding workshop,
+T09,Two records are inserted successfully,
+T10,One record is replaced under its stable ID,
+T11,Deleted record no longer appears,
+T12,Embedding model identifier is recorded,
